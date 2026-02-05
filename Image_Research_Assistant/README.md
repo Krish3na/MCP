@@ -15,6 +15,10 @@ The **MCP Client** acts as the intelligent orchestrator, managing the flow of da
 The application features a user-friendly web interface built with Gradio, allowing easy image upload and interaction.
 ![Gradio User Interface](UI.png)
 
+## Input Image
+ The image used for this example is the Pyramids of Giza.
+![Input Image](Input.png)
+
 ## Example Result
 Here is an example of the assistant analyzing an image of the Pyramids and providing a research summary.
 ![Example Output](Result.png)
